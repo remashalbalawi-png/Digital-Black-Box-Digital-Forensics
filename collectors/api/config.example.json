@@ -1,0 +1,8 @@
+{
+  "server_url": "http://127.0.0.1:8000",
+  "collector_uuid": "PASTE_COLLECTOR_UUID",
+  "api_key": "replace-me",
+  "source_uuid": "PASTE_SOURCE_UUID",
+  "timeout_seconds": 15,
+  "max_buffer_events": 100000
+}

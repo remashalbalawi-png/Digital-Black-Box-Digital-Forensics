@@ -1,0 +1,11 @@
+{
+  "server_url": "http://127.0.0.1:8000",
+  "collector_uuid": "PASTE_COLLECTOR_UUID",
+  "api_key": "replace-me",
+  "source_uuid": "PASTE_LINUX_SOURCE_UUID",
+  "poll_seconds": 15,
+  "max_events_per_poll": 100,
+  "timeout_seconds": 15,
+  "max_buffer_events": 100000,
+  "heartbeat_seconds": 60
+}

@@ -1,0 +1,18 @@
+[Unit]
+Description=Digital Black Box FastAPI Service
+After=network.target
+
+[Service]
+Type=simple
+User=dbb
+Group=dbb
+WorkingDirectory=/srv/digital-black-box/backend
+EnvironmentFile=/srv/digital-black-box/backend/.env
+ExecStart=/srv/digital-black-box/backend/.venv/bin/python /srv/digital-black-box/backend/run_server.py
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

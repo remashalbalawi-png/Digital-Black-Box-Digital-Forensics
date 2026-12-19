@@ -1,0 +1,14 @@
+{
+  "server_url": "https://blackbox.example.com",
+  "collector_uuid": "COPY_FROM_CONNECTOR_DIALOG",
+  "api_key": "replace-me",
+  "listen_host": "0.0.0.0",
+  "udp_port": 5514,
+  "tcp_port": 5514,
+  "source_refresh_seconds": 60,
+  "allow_single_source_fallback": false,
+  "max_message_bytes": 65535,
+  "memory_queue_size": 10000,
+  "max_buffer_events": 100000,
+  "timeout_seconds": 15
+}
